@@ -1,9 +1,9 @@
 {
   "summoner": "Mystery Shrimp#EUW",
-  "updatedAt": "2026-11-19T22:35:11.622Z",
+  "updatedAt": "2026-12-01T00:40:51.565Z",
   "seasonStart": "2026-01-08T00:00:00.000Z",
   "source": "match-v5-season",
-  "completedCount": 48,
+  "completedCount": 49,
   "totalChampions": 173,
   "champions": [
     {
@@ -624,7 +624,7 @@
     {
       "id": 14,
       "name": "Sion",
-      "done": false
+      "done": true
     },
     {
       "id": 15,
