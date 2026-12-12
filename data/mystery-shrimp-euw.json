@@ -1,9 +1,9 @@
 {
   "summoner": "Mystery Shrimp#EUW",
-  "updatedAt": "2026-12-12T16:49:40.269Z",
+  "updatedAt": "2026-12-12T17:17:21.778Z",
   "seasonStart": "2026-01-08T00:00:00.000Z",
   "source": "match-v5-season",
-  "completedCount": 53,
+  "completedCount": 54,
   "totalChampions": 173,
   "champions": [
     {
@@ -724,7 +724,7 @@
     {
       "id": 77,
       "name": "Udyr",
-      "done": false
+      "done": true
     },
     {
       "id": 6,
