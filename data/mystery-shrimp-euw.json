@@ -1,9 +1,9 @@
 {
   "summoner": "Mystery Shrimp#EUW",
-  "updatedAt": "2026-12-12T14:51:06.652Z",
+  "updatedAt": "2026-12-12T16:16:50.428Z",
   "seasonStart": "2026-01-08T00:00:00.000Z",
   "source": "match-v5-season",
-  "completedCount": 51,
+  "completedCount": 52,
   "totalChampions": 173,
   "champions": [
     {
@@ -79,7 +79,7 @@
     {
       "id": 432,
       "name": "Bard",
-      "done": false
+      "done": true
     },
     {
       "id": 200,
