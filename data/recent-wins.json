@@ -19,6 +19,25 @@
     ]
   },
   {
+    "matchId": "EUW1_8074242527",
+    "summoner": "Drain CEO D9#GTBSG",
+    "championId": 902,
+    "gameEnd": 1797092177013,
+    "kda": {
+      "kills": 12,
+      "deaths": 4,
+      "assists": 27
+    },
+    "items": [
+      226616,
+      447119,
+      223143,
+      226617,
+      226621,
+      223110
+    ]
+  },
+  {
     "matchId": "EUW1_8074140090",
     "summoner": "Mystery Shrimp#EUW",
     "championId": 887,
@@ -908,25 +927,6 @@
       223135,
       223040,
       223031
-    ]
-  },
-  {
-    "matchId": "EUW1_8023426779",
-    "summoner": "MiniGoaen#EUW",
-    "championId": 92,
-    "gameEnd": 1792837874786,
-    "kda": {
-      "kills": 8,
-      "deaths": 7,
-      "assists": 10
-    },
-    "items": [
-      223146,
-      447109,
-      447115,
-      226694,
-      226676,
-      226699
     ]
   }
 ]
