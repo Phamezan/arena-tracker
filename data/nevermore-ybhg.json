@@ -1,9 +1,9 @@
 {
   "summoner": "Nevermore#YBHG",
-  "updatedAt": "2026-11-07T01:32:04.268Z",
+  "updatedAt": "2026-12-19T23:49:39.166Z",
   "seasonStart": "2026-01-08T00:00:00.000Z",
   "source": "match-v5-season",
-  "completedCount": 68,
+  "completedCount": 69,
   "totalChampions": 173,
   "champions": [
     {
@@ -624,7 +624,7 @@
     {
       "id": 14,
       "name": "Sion",
-      "done": false
+      "done": true
     },
     {
       "id": 15,
