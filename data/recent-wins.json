@@ -1,5 +1,24 @@
 [
   {
+    "matchId": "EUW1_8081924911",
+    "summoner": "Cifera#Swift",
+    "championId": 157,
+    "gameEnd": 1797724124363,
+    "kda": {
+      "kills": 3,
+      "deaths": 11,
+      "assists": 8
+    },
+    "items": [
+      223006,
+      223031,
+      226673,
+      223036,
+      443054,
+      443069
+    ]
+  },
+  {
     "matchId": "EUW1_8075033435",
     "summoner": "MiniGoaen#EUW",
     "championId": 246,
@@ -902,25 +921,6 @@
       447106,
       223153,
       223124
-    ]
-  },
-  {
-    "matchId": "EUW1_8023868131",
-    "summoner": "MiniGoaen#EUW",
-    "championId": 350,
-    "gameEnd": 1792862694309,
-    "kda": {
-      "kills": 5,
-      "deaths": 3,
-      "assists": 30
-    },
-    "items": [
-      223107,
-      226617,
-      447108,
-      226621,
-      223504,
-      222530
     ]
   }
 ]
