@@ -1,5 +1,21 @@
 [
   {
+    "matchId": "EUW1_8087500633",
+    "summoner": "duus#mvp",
+    "championId": 5,
+    "gameEnd": 1798229846248,
+    "kda": {
+      "kills": 30,
+      "deaths": 7,
+      "assists": 4
+    },
+    "items": [
+      447103,
+      220012,
+      447121
+    ]
+  },
+  {
     "matchId": "EUW1_8083093838",
     "summoner": "Mystery Shrimp#EUW",
     "championId": 32,
@@ -902,25 +918,6 @@
       443056,
       223036,
       223031
-    ]
-  },
-  {
-    "matchId": "EUW1_8024772446",
-    "summoner": "MiniGoaen#EUW",
-    "championId": 8,
-    "gameEnd": 1792934193831,
-    "kda": {
-      "kills": 7,
-      "deaths": 4,
-      "assists": 31
-    },
-    "items": [
-      447118,
-      447106,
-      223135,
-      443056,
-      223089,
-      447103
     ]
   }
 ]
